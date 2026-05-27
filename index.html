@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>INSIGHTS — The 16 Claude Code Workstyles</title>
+  <meta name="description" content="Sixteen ways to boss an AI around. One of them is yours. Answer twelve questions and find out exactly how you drive — and where you crash." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@500;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <script src="data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+
+<body>
+
+  <!-- ============================================================
+       STICKY NAV
+       ============================================================ -->
+  <nav id="siteNav" class="site-nav" aria-label="Site navigation">
+    <a class="brand" href="#hero">
+      <span class="brand-dot" aria-hidden="true"></span>
+      INSIGHTS
+    </a>
+    <div class="nav-inner">
+      <a href="#axes"     class="nav-link"><span class="nav-link-num">02</span>AXES</a>
+      <a href="#quiz"     class="nav-link"><span class="nav-link-num">03</span>ASSESSMENT</a>
+      <a href="#result"   class="nav-link"><span class="nav-link-num">04</span>RESULT</a>
+      <a href="#typeGrid" class="nav-link"><span class="nav-link-num">05</span>TYPES</a>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+       01 / 06 — HERO
+       ============================================================ -->
+  <section id="hero" class="page-section section-dark" aria-labelledby="heroHeadline">
+    <div class="parallax-word" data-parallax-speed="0.3" aria-hidden="true">INSIGHTS</div>
+
+    <div class="section-inner hero-inner">
+      <div class="section-header">
+        <span class="counter">01 / 06</span>
+        <span class="meta">
+          <span>WORKSTYLE.TEST</span>
+          <span>16 TYPES · 4 AXES · 12 Q</span>
+        </span>
+      </div>
+
+      <span class="hero-kicker">THE 16 CLAUDE CODE WORKSTYLES</span>
+
+      <h1 id="heroHeadline" class="headline-hero glitch" data-text="INSIGHTS" aria-label="INSIGHTS">INSIGHTS</h1>
+
+      <p class="hero-sub">
+        Sixteen ways to boss an AI around. One of them is yours. Answer
+        twelve questions and find out exactly how you drive — and where you crash.
+      </p>
+
+      <div class="hero-cta-row">
+        <button class="btn btn-filled" data-quiz-start type="button" aria-label="Take the assessment quiz">
+          <span class="lbl">TAKE THE ASSESSMENT</span>
+          <span class="btn-arrow" aria-hidden="true"></span>
+        </button>
+        <a href="#types" class="btn" aria-label="Browse all 16 workstyle types">
+          BROWSE THE 16
+        </a>
+      </div>
+    </div>
+
+    <div class="scroll-cue" aria-hidden="true">
+      <span>SCROLL</span>
+      <span class="bar"></span>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       02 / 06 — THE FOUR AXES
+       ============================================================ -->
+  <section id="axes" class="page-section section-light" aria-labelledby="axesHeading">
+    <div class="parallax-word" data-parallax-speed="0.38" aria-hidden="true">AXES</div>
+
+    <div class="section-inner">
+      <div class="section-header">
+        <span class="counter">02 / 06</span>
+        <span class="meta">
+          <span>[ SYSTEM.AXES ]</span>
+          <span>4 DIMENSIONS · 2 POLES EACH</span>
+        </span>
+      </div>
+
+      <h2 id="axesHeading" class="section-display">THE FOUR<br>AXES</h2>
+      <p class="section-blurb">
+        Four binary dimensions encode how you work. Each axis is a spectrum
+        with two poles. Your answers settle your position on all four — and
+        the combination becomes your code.
+      </p>
+
+      <div class="axes-grid" aria-label="The four axes">
+
+        <!-- APPROACH -->
+        <div class="axis-panel" data-axis="approach" aria-label="Approach axis">
+          <div class="axis-panel__header">
+            <span class="axis-panel__label">APPROACH</span>
+            <span class="axis-panel__blurb">How you open a task.</span>
+          </div>
+          <div class="axis-panel__poles">
+            <div class="axis-pole">
+              <span class="axis-pole__letter">P</span>
+              <span class="axis-pole__name">PLANNER</span>
+              <span class="axis-pole__gloss">Maps the whole thing before touching a file. Lives in plan mode.</span>
+            </div>
+            <div class="axis-pole__divider" aria-hidden="true">VS</div>
+            <div class="axis-pole">
+              <span class="axis-pole__letter">D</span>
+              <span class="axis-pole__name">DIVER</span>
+              <span class="axis-pole__gloss">Types the prompt and goes. Figures it out mid-flight.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- REINS -->
+        <div class="axis-panel" data-axis="reins" aria-label="Reins axis">
+          <div class="axis-panel__header">
+            <span class="axis-panel__label">REINS</span>
+            <span class="axis-panel__blurb">How long a leash the agent gets.</span>
+          </div>
+          <div class="axis-panel__poles">
+            <div class="axis-pole">
+              <span class="axis-pole__letter">A</span>
+              <span class="axis-pole__name">AUTONOMIST</span>
+              <span class="axis-pole__gloss">Long leash. Auto-accept, overnight runs, 'just go.'</span>
+            </div>
+            <div class="axis-pole__divider" aria-hidden="true">VS</div>
+            <div class="axis-pole">
+              <span class="axis-pole__letter">S</span>
+              <span class="axis-pole__name">STEERER</span>
+              <span class="axis-pole__gloss">Short leash. Approves every step, reads every diff.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- PROOF -->
+        <div class="axis-panel" data-axis="proof" aria-label="Proof axis">
+          <div class="axis-panel__header">
+            <span class="axis-panel__label">PROOF</span>
+            <span class="axis-panel__blurb">How you decide it's actually done.</span>
+          </div>
+          <div class="axis-panel__poles">
+            <div class="axis-pole">
+              <span class="axis-pole__letter">V</span>
+              <span class="axis-pole__name">VERIFIER</span>
+              <span class="axis-pole__gloss">Needs it green. Tests, screenshots, live proof — or it didn't happen.</span>
+            </div>
+            <div class="axis-pole__divider" aria-hidden="true">VS</div>
+            <div class="axis-pole">
+              <span class="axis-pole__letter">T</span>
+              <span class="axis-pole__name">TRUSTER</span>
+              <span class="axis-pole__gloss">Reads right, looks right, ship it. The agent said done; done.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- SCALE -->
+        <div class="axis-panel" data-axis="scale" aria-label="Scale axis">
+          <div class="axis-panel__header">
+            <span class="axis-panel__label">SCALE</span>
+            <span class="axis-panel__blurb">How you spread the work.</span>
+          </div>
+          <div class="axis-panel__poles">
+            <div class="axis-pole">
+              <span class="axis-pole__letter">O</span>
+              <span class="axis-pole__name">ORCHESTRATOR</span>
+              <span class="axis-pole__gloss">Fans out subagents and worktrees. Conducts a swarm.</span>
+            </div>
+            <div class="axis-pole__divider" aria-hidden="true">VS</div>
+            <div class="axis-pole">
+              <span class="axis-pole__letter">F</span>
+              <span class="axis-pole__name">FOCUSER</span>
+              <span class="axis-pole__gloss">One agent, one thread, head down, deep and linear.</span>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /.axes-grid -->
+    </div>
+  </section>
+
+  <!-- ============================================================
+       03 / 06 — THE ASSESSMENT (quiz host)
+       ============================================================ -->
+  <section id="quiz" class="page-section section-dark" aria-labelledby="quizHeading">
+    <div class="parallax-word" data-parallax-speed="0.32" aria-hidden="true">QUIZ</div>
+
+    <div class="section-inner">
+      <div class="section-header">
+        <span class="counter">03 / 06</span>
+        <span class="meta">
+          <span>[ ASSESSMENT.RUN ]</span>
+          <span>12 QUESTIONS · 4 AXES</span>
+        </span>
+      </div>
+
+      <h2 id="quizHeading" class="section-display">THE<br>ASSESSMENT</h2>
+
+      <!-- Quiz start state — visible before quiz begins -->
+      <div id="quizStart" class="quiz-start" aria-label="Start the assessment">
+        <p class="quiz-start__copy">
+          Twelve questions. Four axes. One code. Answer honestly — the roast
+          is specifically calibrated to your denial.
+        </p>
+        <button class="btn btn-filled" data-quiz-start type="button" aria-label="Start the quiz">
+          <span class="lbl">START</span>
+          <span class="btn-arrow" aria-hidden="true"></span>
+        </button>
+      </div>
+
+      <!-- Progress indicator — JS populates this -->
+      <div id="quizProgress" class="quiz-progress" role="status" aria-live="polite" aria-label="Quiz progress">
+        <!-- JS: "Q 1 / 12" etc. -->
+      </div>
+
+      <!-- Question card — JS injects current question here -->
+      <div id="quizCard" class="quiz-card" aria-live="polite" aria-label="Current question">
+        <!-- JS renders:
+             <p class="quiz-card__prompt">…question text…</p>
+             <div class="quiz-card__choices">
+               <button class="quiz-choice" data-pole="P">…</button>
+               <button class="quiz-choice" data-pole="D">…</button>
+             </div>
+        -->
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       04 / 06 — YOUR RESULT
+       JS toggles .is-revealed to show; starts hidden via CSS.
+       ============================================================ -->
+  <section id="result" class="page-section section-light" aria-labelledby="resultName" aria-live="polite">
+    <div class="parallax-word" data-parallax-speed="0.28" aria-hidden="true">RESULT</div>
+
+    <div class="section-inner">
+      <div class="section-header">
+        <span class="counter">04 / 06</span>
+        <span class="meta">
+          <span>[ RESULT.OUT ]</span>
+          <span>YOUR WORKSTYLE CODE</span>
+        </span>
+      </div>
+
+      <div class="result-card">
+
+        <!-- Code + type name -->
+        <div class="result-card__header">
+          <span id="resultCode" class="result-code" aria-label="Your four-letter workstyle code">
+            <!-- JS: e.g. PAVO -->
+          </span>
+          <h2 id="resultName" class="result-name">
+            <!-- JS: e.g. The Showrunner -->
+          </h2>
+        </div>
+
+        <!-- Tagline -->
+        <p id="resultTagline" class="result-tagline">
+          <!-- JS fills -->
+        </p>
+
+        <!-- Blurb -->
+        <p id="resultBlurb" class="result-blurb">
+          <!-- JS fills -->
+        </p>
+
+        <!-- At your best / watch out columns -->
+        <div class="result-duality">
+          <div class="result-duality__col">
+            <span class="result-duality__label">AT YOUR BEST</span>
+            <p id="resultBest" class="result-duality__body">
+              <!-- JS fills -->
+            </p>
+          </div>
+          <div class="result-duality__col">
+            <span class="result-duality__label">WATCH OUT FOR</span>
+            <p id="resultWatch" class="result-duality__body">
+              <!-- JS fills -->
+            </p>
+          </div>
+        </div>
+
+        <!-- HOW TO LEVEL UP tips — JS populates #resultTips -->
+        <div class="result-levelup">
+          <span class="result-duality__label">HOW TO LEVEL UP</span>
+          <ul id="resultTips" class="tips-list" aria-label="Improvement tips">
+            <!-- JS appends <li class="tips-list__item"> entries here -->
+          </ul>
+        </div>
+
+        <!-- Axis bars — JS builds .axis-bar elements here -->
+        <div id="resultBars" class="result-bars" aria-label="Axis breakdown">
+          <!-- JS renders for each axis:
+               <div class="axis-bar" data-axis="approach">
+                 <span class="axis-bar__label">APPROACH</span>
+                 <div class="axis-bar__track">
+                   <div class="axis-bar__fill" style="width: X%"></div>
+                 </div>
+                 <span class="axis-bar__pole">PLANNER</span>
+               </div>
+          -->
+        </div>
+
+        <!-- Actions -->
+        <div class="result-actions">
+          <button class="btn btn-filled" data-action="retake" type="button" aria-label="Retake the assessment">
+            RETAKE
+          </button>
+          <button class="btn" data-action="share" type="button" aria-label="Copy shareable link to your result">
+            SHARE RESULT
+          </button>
+        </div>
+
+      </div><!-- /.result-card -->
+    </div>
+  </section>
+
+  <!-- ============================================================
+       05 / 06 — THE 16 TYPES (gallery)
+       ============================================================ -->
+  <section id="types" class="page-section section-dark" aria-labelledby="typesHeading">
+    <div class="parallax-word" data-parallax-speed="0.35" aria-hidden="true">TYPES</div>
+
+    <div class="section-inner">
+      <div class="section-header">
+        <span class="counter">05 / 06</span>
+        <span class="meta">
+          <span>[ TYPES.GALLERY ]</span>
+          <span>16 WORKSTYLES · 4 GROUPS</span>
+        </span>
+      </div>
+
+      <h2 id="typesHeading" class="section-display">THE 16<br>TYPES</h2>
+      <p class="section-blurb">
+        Click any card to flip it. Your code is somewhere in here.
+        Find yourself. Deny it. Come back and check again.
+      </p>
+
+      <!-- JS appends 16 .type-card elements here -->
+      <div id="typeGrid" class="type-grid" aria-label="The 16 Claude Code workstyle types">
+        <!-- JS renders for each type:
+             <div class="type-card" data-code="PAVO" data-group="strategist"
+                  role="button" tabindex="0" aria-label="Type PAVO: The Showrunner. Click to flip.">
+               <div class="type-card__inner">
+                 <div class="type-card__front">
+                   <span class="type-card__code">PAVO</span>
+                   <span class="type-card__name">The Showrunner</span>
+                   <span class="type-card__group">STRATEGIST</span>
+                 </div>
+                 <div class="type-card__back">
+                   <p class="type-card__tagline">…tagline…</p>
+                   <p class="type-card__blurb">…blurb…</p>
+                   <ul class="type-card__tips" aria-label="Improvement tips">
+                     <!-- JS appends <li class="type-card__tips-item"> entries here -->
+                   </ul>
+                 </div>
+               </div>
+             </div>
+        -->
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       06 / 06 — FOOTER
+       ============================================================ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="section-inner">
+      <div class="section-header">
+        <span class="counter">06 / 06</span>
+        <span class="meta">
+          <span>[ END.FILE ]</span>
+          <span>DANIMEMES CINEMATIC UNIVERSE</span>
+        </span>
+      </div>
+
+      <div class="footer-rule" aria-hidden="true"></div>
+
+      <div class="footer-body">
+        <p class="footer-flavor">
+          INSIGHTS &middot; 16 WORKSTYLES &middot; ONE OF THEM IS YOU &middot;
+          built in the danimemes cinematic universe
+        </p>
+        <p class="footer-sub">
+          A no-build interactive workstyle assessment for Claude Code users.
+          <br>Four axes. One code. Zero excuses.
+        </p>
+      </div>
+
+      <div class="footer-bar">
+        <span>INSIGHTS &copy; 2026</span>
+        <span>FOUR AXES &middot; SIXTEEN TYPES &middot; ONE OF THEM IS YOU</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
