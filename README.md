@@ -220,5 +220,5 @@ I could improve.
 
 ## License
 
-No license file is present in this repository. All rights are reserved by
-default unless a license is added.
+Released under the [MIT License](LICENSE) — © 2026 EricChan277. You're free to
+use, modify, and distribute it; just keep the copyright notice.
