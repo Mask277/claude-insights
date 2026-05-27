@@ -997,19 +997,31 @@ a {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 2px;
+  /* Cards size to their own height; an expanded card must not stretch the
+     other (compact) cards sharing its row. */
+  align-items: start;
 }
 
 /* Individual type card — JS renders with data-code and data-group */
 .type-card {
-  /* min-height replaces aspect-ratio so the tallest back content fits with
-     NO clipping and NO truncation: longest tagline (~89px) + FULL blurb
-     (~161px) + 3 tips (~247px) + gaps + padding. Worst case (PAVO) measures
-     ~569px; 600px gives headroom. Cards are ~273px wide at 4 cols (the
-     tightest wrap), which is the height-driving case. */
-  min-height: 600px;
+  /* Compact by default — only the front (code + name + group) needs to fit.
+     Clicking flips AND expands the card (see .is-flipped below) so the full
+     back content is revealed; closing returns it to this compact height.
+     An explicit height (not min-height) is required so the absolutely
+     positioned faces, sized via .type-card__inner { height: 100% }, resolve
+     correctly now that the grid no longer stretches items (align-items:start). */
+  height: 210px;
   perspective: 900px;
   cursor: pointer;
   position: relative;
+  transition: height 0.45s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Expanded state — grows to fit the tallest fully-expanded back with NO
+   clipping: longest tagline (~89px) + FULL blurb (~161px) + 3 tips (~247px)
+   + gaps + padding. Worst case (PAVO) measures ~569px; 600px gives headroom. */
+.type-card.is-flipped {
+  height: 600px;
 }
 
 .type-card:focus-visible {
